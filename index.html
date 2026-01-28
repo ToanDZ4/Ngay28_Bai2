@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quản Lý Bài Viết</title>
+    <style>
+      body {
+        font-family: sans-serif;
+        max-width: 800px;
+        margin: 0 auto;
+        padding: 20px;
+      }
+      .form-container {
+        background: #f4f4f4;
+        padding: 15px;
+        margin-bottom: 20px;
+        border-radius: 5px;
+      }
+      input,
+      textarea {
+        display: block;
+        width: 100%;
+        margin-bottom: 10px;
+        padding: 8px;
+        box-sizing: border-box;
+      }
+      button {
+        padding: 8px 15px;
+        cursor: pointer;
+        background: #007bff;
+        color: white;
+        border: none;
+        border-radius: 4px;
+      }
+      button.delete-btn {
+        background: #dc3545;
+        margin-left: 5px;
+      }
+      button.edit-btn {
+        background: #ffc107;
+        color: black;
+      }
+      .post-item {
+        border: 1px solid #ddd;
+        padding: 15px;
+        margin-bottom: 15px;
+        border-radius: 5px;
+      }
+      .soft-deleted h3,
+      .soft-deleted p {
+        text-decoration: line-through;
+        color: #888;
+      }
+      .comment-section {
+        margin-top: 15px;
+        border-top: 1px dashed #ccc;
+        padding-top: 10px;
+        background: #fafafa;
+        padding: 10px;
+      }
+      .comment-item {
+        display: flex;
+        justify-content: space-between;
+        border-bottom: 1px solid #eee;
+        padding: 5px 0;
+        font-size: 0.9em;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Quản Lý Bài Viết & Bình Luận</h1>
+
+    <div class="form-container">
+      <h3>Thông tin bài viết</h3>
+      <input type="hidden" id="id_txt" />
+      <input type="text" id="title_txt" placeholder="Tiêu đề bài viết" />
+      <input type="number" id="view_txt" placeholder="Lượt xem" />
+      <button onclick="SavePost()">Lưu Bài Viết</button>
+    </div>
+
+    <div id="post-list"></div>
+
+    <script src="main.js"></script>
+  </body>
+</html>
